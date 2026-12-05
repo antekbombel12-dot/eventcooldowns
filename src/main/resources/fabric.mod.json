@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "eventcooldowns",
+  "version": "1.0.0",
+  "name": "Event Cooldowns",
+  "description": "Cooldowny przedmiotow eventowych.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.cooldown.EventCooldowns"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
